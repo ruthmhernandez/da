@@ -349,6 +349,174 @@
       </div>
     </section>
 
+<style>
+/* Data Detectives Project Section */
+.dd-section {
+    padding: 30px 0 60px;
+}
+
+.dd-label {
+    color: #A94420;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+.dd-heading {
+    color: #202938;
+    font-size: clamp(36px, 5vw, 58px);
+    font-weight: 800;
+    letter-spacing: -2px;
+    margin: 0 0 12px;
+}
+
+.dd-intro {
+    color: #777777;
+    font-size: 19px;
+    line-height: 1.6;
+    margin-bottom: 42px;
+}
+
+.dd-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.dd-card {
+    background: #FFFFFF;
+    border: 1px solid #E5E0D8;
+    border-radius: 28px;
+    padding: 36px 34px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dd-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(32, 41, 56, 0.08);
+}
+
+.dd-card h3 {
+    color: #202938;
+    font-size: 23px;
+    font-weight: 800;
+    margin: 0 0 18px;
+}
+
+.dd-card p {
+    color: #777777;
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0 0 34px;
+}
+
+.dd-button {
+    display: inline-block;
+    background: #F47716;
+    color: #FFFFFF !important;
+    text-decoration: none !important;
+    font-size: 17px;
+    font-weight: 800;
+    padding: 19px 25px;
+    border-radius: 16px;
+    box-shadow: 0 8px 18px rgba(244, 119, 22, 0.20);
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.dd-button:hover {
+    background: #DF6208;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+    .dd-card {
+        padding: 28px 24px;
+    }
+
+    .dd-intro {
+        font-size: 17px;
+    }
+
+    .dd-button {
+        font-size: 16px;
+    }
+}
+</style>
+
+<section id="data-detectives" class="dd-section">
+
+    <div class="dd-label">MY WORK</div>
+
+    <h2 class="dd-heading">Data Detectives Project.</h2>
+
+    <p class="dd-intro">
+        Explore my interactive data analysis tools,
+        cryptography lab, and project resources.
+    </p>
+
+    <div class="dd-grid">
+
+        <!-- Tool 1: CSV Data Workbench -->
+        <article class="dd-card">
+            <h3>CSV Data Workbench</h3>
+
+            <p>
+                An interactive tool for exploring,
+                cleaning, analyzing, and visualizing
+                CSV datasets.
+            </p>
+
+            <a
+                href="./csv_data_workbench.html"
+                class="dd-button"
+                target="_blank"
+                rel="noopener noreferrer">
+                Open the tool
+            </a>
+        </article>
+
+        <!-- Tool 2: Cipher Lab -->
+        <article class="dd-card">
+            <h3>Cipher Lab</h3>
+
+            <p>
+                An interactive tool for working with
+                ciphers and decoding encrypted messages.
+            </p>
+
+            <a
+                href="./cipher_lab.html"
+                class="dd-button"
+                target="_blank"
+                rel="noopener noreferrer">
+                Open the tool
+            </a>
+        </article>
+
+        <!-- Google Drive Folder -->
+        <article class="dd-card">
+            <h3>Data Detectives Resources</h3>
+
+            <p>
+                Access the project documents,
+                assignment materials, and supporting
+                resources in Google Drive.
+            </p>
+
+            <a
+                href="https://drive.google.com/drive/folders/1erMhf9ZONfny1vWuCX3BOXxfNFg0A3Qo?usp=sharing"
+                class="dd-button"
+                target="_blank"
+                rel="noopener noreferrer">
+                View project folder
+            </a>
+        </article>
+
+    </div>
+</section>
+
     <section id="contact">
       <div class="container">
         <div class="section-head">
@@ -375,36 +543,6 @@
     </section>
   </main>
   
-<section id="data-detectives">
-    <h2>Data Detectives Project</h2>
-
-    <p>
-        A collection of interactive tools and resources
-        created for my Data Detectives assignments.
-    </p>
-
-    <ul>
-        <li>
-            <a href="./csv_data_workbench.html" target="_blank" rel="noopener noreferrer">
-                CSV Data Workbench
-            </a>
-        </li>
-
-        <li>
-            <a href="./cipher_lab.html" target="_blank" rel="noopener noreferrer">
-                Cipher Lab
-            </a>
-        </li>
-
-        <li>
-            <a href="https://drive.google.com/drive/folders/1erMhf9ZONfny1vWuCX3BOXxfNFg0A3Qo?usp=sharing" target="_blank" rel="noopener noreferrer">
-                Data Detectives Google Drive Folder
-            </a>
-        </li>
-    </ul>
-</section>
-
-
   <footer>
     <div class="container footer-inner">
       <div class="footer-name">Ruth Hernandez<span style="color:var(--orange)">.</span></div>
